@@ -1,1 +1,2 @@
-Welcome to the YTNotifier wiki!
+YTNotifierのWikiへようこそ
+

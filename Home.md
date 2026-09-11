@@ -3,6 +3,19 @@
 YTNotifier は YouTube チャンネルの更新をバックグラウンドで見張り、  
 動画・Short・ライブ・プレミアの公開をリアルタイムに近い形で通知するデスクトップアプリです。
 
-<img width="467" height="672" alt="image" src="https://github.com/user-attachments/assets/c6252128-8c22-432c-b0d1-c67a927fcc6d" />
+<img width="716" height="400" alt="image" src="https://github.com/user-attachments/assets/25c797b7-a9db-48ee-b8d3-6afa5aedeb01" />
 
+### 〇主な機能・特徴
+- **動画・Short・ライブ・プレミアを個別に通知ON/OFF**
+- **ライブ・プレミアの開始前通知** 
+- **時間帯に応じた監視頻度の調整** 
+- **チャンネルをカテゴリで整理** 
+- **通知スタイル・通知音・テーマを自由にカスタマイズ** 
+- **動画のAI要約表示**（Gemini連携） 
+- **プラグインで機能拡張** 
+- **設定のバックアップ・復元** 
 
+### 〇動作環境
+- **対応OS**：Windows 10（バージョン1809以降）／Windows 11
+- **配布形式**：単一の実行ファイル（`YTNotifier.exe`）。.NETランタイム同梱の自己完結型なので、別途ランタイムをインストールする必要はなく、置くだけで起動可能
+- **必要なもの**：YouTube Data API v3 のAPIキー（初回起動時のセットアップウィザードで設定）

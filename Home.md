@@ -3,7 +3,7 @@
 YTNotifier は YouTube チャンネルの更新をバックグラウンドで見張り、  
 動画・Short・ライブ・プレミアの公開をリアルタイムに近い形で通知するデスクトップアプリです。
 
-<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/6a0fe3cc-6722-4f05-99bd-a8abdd828a85" />
+<img width="825" height="460" alt="image" src="https://github.com/user-attachments/assets/053e819e-722d-4319-bbc0-d1542665934d" />
 
 ### 〇主な機能・特徴
 - **動画・Short・ライブ・プレミアを個別に通知ON/OFF**
